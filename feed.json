@@ -2327,5 +2327,9 @@
 {"type":"individual","lat":38.23,"lng":-88.74,"city":"Belle Rive","state":"IL"},
 {"type":"individual","lat":34.61,"lng":-98.47,"city":"Lawton","state":"OK"},
 {"type":"individual","lat":39.11,"lng":-84.24,"city":"Batavia","state":"OH"},
-{"type":"individual","lat":38.94,"lng":-83.89,"city":"Georgetown","state":"OH"}
+{"type":"individual","lat":38.94,"lng":-83.89,"city":"Georgetown","state":"OH"},
+{"type":"individual","lat":45.05,"lng":-93.44,"city":"Plymouth","state":"MN"},
+{"type":"individual","lat":39.99,"lng":-86.35,"city":"Whitestown","state":"IN"},
+{"type":"individual","lat":40.48,"lng":-85.95,"city":"Greentown","state":"IN"},
+{"type":"individual","lat":29.32,"lng":-81.08,"city":"Ormond Beach","state":"FL"}
 ]
