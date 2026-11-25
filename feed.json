@@ -2331,5 +2331,11 @@
 {"type":"individual","lat":45.05,"lng":-93.44,"city":"Plymouth","state":"MN"},
 {"type":"individual","lat":39.99,"lng":-86.35,"city":"Whitestown","state":"IN"},
 {"type":"individual","lat":40.48,"lng":-85.95,"city":"Greentown","state":"IN"},
-{"type":"individual","lat":29.32,"lng":-81.08,"city":"Ormond Beach","state":"FL"}
+{"type":"individual","lat":29.32,"lng":-81.08,"city":"Ormond Beach","state":"FL"},
+{"type":"individual","lat":46.16,"lng":-123.9,"city":"Warrenton","state":"OR"},
+{"type":"individual","lat":30.28,"lng":-97.71,"city":"Austin","state":"TX"},
+{"type":"individual","lat":39.55,"lng":-86.36,"city":"Mooresville","state":"IN"},
+{"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
+{"type":"individual","lat":40.59,"lng":-81.58,"city":"Dundee","state":"OH"},
+{"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"}
 ]
