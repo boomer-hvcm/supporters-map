@@ -2337,5 +2337,7 @@
 {"type":"individual","lat":39.55,"lng":-86.36,"city":"Mooresville","state":"IN"},
 {"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
 {"type":"individual","lat":40.59,"lng":-81.58,"city":"Dundee","state":"OH"},
-{"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"}
+{"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
+{"type":"individual","lat":37.14,"lng":-92.31,"city":"Mountain Grove","state":"MO"},
+{"type":"individual","lat":39.77,"lng":-86.28,"city":"Indianapolis","state":"IN"}
 ]
