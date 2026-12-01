@@ -2339,5 +2339,8 @@
 {"type":"individual","lat":40.59,"lng":-81.58,"city":"Dundee","state":"OH"},
 {"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
 {"type":"individual","lat":37.14,"lng":-92.31,"city":"Mountain Grove","state":"MO"},
-{"type":"individual","lat":39.77,"lng":-86.28,"city":"Indianapolis","state":"IN"}
+{"type":"individual","lat":39.77,"lng":-86.28,"city":"Indianapolis","state":"IN"},
+{"type":"individual","lat":40.38,"lng":-85.96,"city":"Windfall","state":"IN"},
+{"type":"individual","lat":35.25,"lng":-114.01,"city":"Kingman","state":"AZ"},
+{"type":"individual","lat":40.42,"lng":-80.22,"city":"Oakdale","state":"PA"}
 ]
