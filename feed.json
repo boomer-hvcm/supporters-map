@@ -2342,5 +2342,7 @@
 {"type":"individual","lat":39.77,"lng":-86.28,"city":"Indianapolis","state":"IN"},
 {"type":"individual","lat":40.38,"lng":-85.96,"city":"Windfall","state":"IN"},
 {"type":"individual","lat":35.25,"lng":-114.01,"city":"Kingman","state":"AZ"},
-{"type":"individual","lat":40.42,"lng":-80.22,"city":"Oakdale","state":"PA"}
+{"type":"individual","lat":40.42,"lng":-80.22,"city":"Oakdale","state":"PA"},
+{"type":"individual","lat":32.51,"lng":-85.09,"city":"Smiths","state":"AL"},
+{"type":"individual","lat":37.96,"lng":-91.71,"city":"Roll","state":"MO"}
 ]
