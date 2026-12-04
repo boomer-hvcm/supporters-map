@@ -2338,12 +2338,16 @@
 {"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
 {"type":"individual","lat":40.59,"lng":-81.58,"city":"Dundee","state":"OH"},
 {"type":"individual","lat":38.39,"lng":-84.3,"city":"Cynthiana","state":"KY"},
-{"type":"individual","lat":37.14,"lng":-92.31,"city":"Mountain Grove","state":"MO"},
+{"type":"church","lat":37.14,"lng":-92.31,"city":"Mountain Grove","state":"MO"},
 {"type":"individual","lat":39.77,"lng":-86.28,"city":"Indianapolis","state":"IN"},
 {"type":"individual","lat":40.38,"lng":-85.96,"city":"Windfall","state":"IN"},
 {"type":"individual","lat":35.25,"lng":-114.01,"city":"Kingman","state":"AZ"},
 {"type":"individual","lat":40.42,"lng":-80.22,"city":"Oakdale","state":"PA"},
 {"type":"individual","lat":32.51,"lng":-85.09,"city":"Smiths","state":"AL"},
 {"type":"individual","lat":37.96,"lng":-91.71,"city":"Roll","state":"MO"},
-{"type":"individual","lat":39.77,"lng":-88.86,"city":"Mount Zion","state":"IL"}
+{"type":"individual","lat":39.77,"lng":-88.86,"city":"Mount Zion","state":"IL"},
+{"type":"individual","lat":40.75,"lng":-86.06,"city":"Peru","state":"IN"},
+{"type":"individual","lat":38.33,"lng":-88.92,"city":"Mt. Vernon","state":"IL"},
+{"type":"individual","lat":40.75,"lng":-86.06,"city":"Peru","state":"IN"},
+{"type":"individual","lat":40.49,"lng":-80.11,"city":"Coraopolis","state":"PA"}
 ]
