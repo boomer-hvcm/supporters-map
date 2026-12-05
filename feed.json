@@ -2349,5 +2349,15 @@
 {"type":"individual","lat":40.75,"lng":-86.06,"city":"Peru","state":"IN"},
 {"type":"individual","lat":38.33,"lng":-88.92,"city":"Mt. Vernon","state":"IL"},
 {"type":"individual","lat":40.75,"lng":-86.06,"city":"Peru","state":"IN"},
-{"type":"individual","lat":40.49,"lng":-80.11,"city":"Coraopolis","state":"PA"}
+{"type":"individual","lat":40.49,"lng":-80.11,"city":"Coraopolis","state":"PA"},
+{"type":"individual","lat":35.62,"lng":-76.74,"city":"Pantego","state":"NC"},
+{"type":"individual","lat":40.09,"lng":-86.38,"city":"Lebanon","state":"IN"},
+{"type":"individual","lat":35.78,"lng":-78.5,"city":"Knightdale","state":"NC"},
+{"type":"individual","lat":38.66,"lng":-87.14,"city":"Washington","state":"IN"},
+{"type":"individual","lat":38.34,"lng":-88.91,"city":"Mt Vernon","state":"IL"},
+{"type":"individual","lat":39.23,"lng":-85.26,"city":"Batesville","state":"IN"},
+{"type":"individual","lat":37.62,"lng":-77.32,"city":"Mechanicsville","state":"VA"},
+{"type":"individual","lat":24.64,"lng":-81.55,"city":"Sugarloaf Key","state":"FL"},
+{"type":"individual","lat":36.81,"lng":-76.2,"city":"Virginia Beach","state":"VA"},
+{"type":"individual","lat":41.55,"lng":-86.43,"city":"North Liberty","state":"IN"}
 ]
