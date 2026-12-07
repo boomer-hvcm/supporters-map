@@ -2359,5 +2359,9 @@
 {"type":"individual","lat":37.62,"lng":-77.32,"city":"Mechanicsville","state":"VA"},
 {"type":"individual","lat":24.64,"lng":-81.55,"city":"Sugarloaf Key","state":"FL"},
 {"type":"individual","lat":36.81,"lng":-76.2,"city":"Virginia Beach","state":"VA"},
-{"type":"individual","lat":41.55,"lng":-86.43,"city":"North Liberty","state":"IN"}
+{"type":"individual","lat":41.55,"lng":-86.43,"city":"North Liberty","state":"IN"},
+{"type":"individual","lat":40.22,"lng":-85.78,"city":"Frankton","state":"IN"},
+{"type":"individual","lat":40.23,"lng":-85.77,"city":"Frankton","state":"IN"},
+{"type":"individual","lat":40.22,"lng":-85.77,"city":"Frankton","state":"IN"},
+{"type":"individual","lat":38.53,"lng":-82.67,"city":"Ironton","state":"OH"}
 ]
