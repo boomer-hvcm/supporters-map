@@ -2545,5 +2545,6 @@
 {"type":"individual","lat":32.68,"lng":-84.82,"city":"Cataula","state":"GA"},
 {"type":"individual","lat":40.75,"lng":-86.06,"city":"PERU","state":"IN"},
 {"type":"individual","lat":41.79,"lng":-85.14,"city":"Bronson","state":"MI"},
-{"type":"individual","lat":40.45,"lng":-82.26,"city":"Danville","state":"OH"}
+{"type":"individual","lat":40.45,"lng":-82.26,"city":"Danville","state":"OH"},
+{"type":"individual","lat":41.64,"lng":-84.46,"city":"Alvordton","state":"OH"}
 ]
