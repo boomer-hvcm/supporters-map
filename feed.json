@@ -2548,5 +2548,6 @@
 {"type":"individual","lat":40.45,"lng":-82.26,"city":"Danville","state":"OH"},
 {"type":"individual","lat":41.64,"lng":-84.46,"city":"Alvordton","state":"OH"},
 {"type":"individual","lat":28.3,"lng":-81.4,"city":"Kissimmee","state":"FL"},
-{"type":"individual","lat":38.45,"lng":-82.63,"city":"Ashland","state":"KY"}
+{"type":"individual","lat":38.45,"lng":-82.63,"city":"Ashland","state":"KY"},
+{"type":"individual","lat":39.64,"lng":-80.05,"city":"Morgantown","state":"WV"}
 ]
