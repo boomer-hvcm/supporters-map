@@ -2550,5 +2550,6 @@
 {"type":"individual","lat":28.3,"lng":-81.4,"city":"Kissimmee","state":"FL"},
 {"type":"individual","lat":38.45,"lng":-82.63,"city":"Ashland","state":"KY"},
 {"type":"individual","lat":39.64,"lng":-80.05,"city":"Morgantown","state":"WV"},
-{"type":"individual","lat":38.67,"lng":-87.16,"city":"Washington","state":"IN"}
+{"type":"individual","lat":38.67,"lng":-87.16,"city":"Washington","state":"IN"},
+{"type":"individual","lat":39.83,"lng":-90.55,"city":"Meredosia","state":"IL"}
 ]
