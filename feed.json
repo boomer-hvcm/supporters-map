@@ -2552,5 +2552,6 @@
 {"type":"individual","lat":39.64,"lng":-80.05,"city":"Morgantown","state":"WV"},
 {"type":"individual","lat":38.67,"lng":-87.16,"city":"Washington","state":"IN"},
 {"type":"individual","lat":39.83,"lng":-90.55,"city":"Meredosia","state":"IL"},
-{"type":"individual","lat":32.62,"lng":-84.75,"city":"WAVERLY HALL","state":"GA"}
+{"type":"individual","lat":32.62,"lng":-84.75,"city":"WAVERLY HALL","state":"GA"},
+{"type":"individual","lat":38.33,"lng":-82.93,"city":"Grayson","state":"KY"}
 ]
